@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Πρώτες Βοήθειες - MOOC</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        header, footer {
+            background-color: #005b96;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #003f6b;
+            padding: 10px 20px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            padding: 20px;
+            background-color: white;
+            margin: 20px auto;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            max-width: 900px;
+        }
+
+        h1, h2, h3 {
+            color: #005b96;
+        }
+
+        ul, ol {
+            margin-left: 20px;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 6px;
+            margin: 10px 0;
+        }
+
+        iframe {
+            width: 100%;
+            height: 315px;
+            border: none;
+            margin-top: 10px;
+        }
+
+        .quiz {
+            background-color: #e8f0fe;
+            padding: 15px;
+            border-left: 5px solid #005b96;
+            border-radius: 6px;
+            margin-top: 20px;
+        }
+
+        hr {
+            border: none;
+            border-top: 2px solid #ccc;
+            margin: 40px 0;
+        }
+
+        .closing {
+            text-align: center;
+            font-style: italic;
+            margin-top: 30px;
+            color: #555;
+        }
+
+@media (max-width: 768px) {
+    nav {
+        display: flex;
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    nav a {
+        margin: 10px 0;
+        font-size: 16px;
+    }
+
+    section {
+        margin: 10px;
+        padding: 15px;
+    }
+
+    header, footer {
+        padding: 15px 10px;
+    }
+
+    h1 {
+        font-size: 20px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+
+    h3 {
+        font-size: 16px;
+    }
+
+    p, li, label {
+        font-size: 15px;
+    }
+
+    button {
+        padding: 10px 15px;
+        font-size: 16px;
+    }
+
+    iframe {
+        height: 200px;
+    }
+
+    .quiz {
+        padding: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 18px;
+    }
+
+    h2 {
+        font-size: 16px;
+    }
+
+    h3 {
+        font-size: 15px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    button {
+        width: 100%;
+        font-size: 14px;
+    }
+}
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Μάθημα: Πρώτες Βοήθειες για Όλους</h1>
+</header>
+
+<nav>
+    <a href="#page1">Εισαγωγή</a>
+    <a href="#page2">ΚΑΡΠΑ</a>
+    <a href="#page3">Τραυματισμοί</a>
+    <a href="#page4">Δηλητηριάσεις</a>
+</nav>
+
+<div style="display: flex; flex-wrap: wrap;">
+    <aside style="flex: 1; min-width: 200px; max-width: 250px; padding: 20px; background: #e1eaff; height: 100vh; position: sticky; top: 0;">
+        <h3>Περιεχόμενα</h3>
+        <ul style="list-style: none; padding-left: 0;">
+            <li><a href="#page1">Εισαγωγή</a></li>
+            <li><a href="#page2">ΚΑΡΠΑ</a></li>
+            <li><a href="#page3">Τραυματισμοί</a></li>
+            <li><a href="#page4">Δηλητηριάσεις</a></li>
+        </ul>
+
+        <h3>Αναζήτηση</h3>
+        <input type="text" id="searchInput" placeholder="Αναζήτηση..." style="width: 100%; padding: 6px; margin-top: 5px;">
+        <button onclick="searchContent()" style="width: 100%; padding: 6px; margin-top: 5px;">Αναζήτηση</button>
+        <p id="searchResult" style="margin-top: 10px; font-style: italic;"></p>
+    </aside>
+
+    <main style="flex: 3; min-width: 0;">
+
+<!-- Σελίδα 1: Εισαγωγή -->
+<section id="page1">
+    <h2>Εισαγωγή στις Πρώτες Βοήθειες</h2>
+    <h3>Τι είναι οι Πρώτες Βοήθειες;</h3>
+    <p>Οι πρώτες βοήθειες είναι η άμεση και προσωρινή βοήθεια που προσφέρεται σε κάποιον που έχει τραυματιστεί ή αρρωστήσει μέχρι να λάβει επαγγελματική ιατρική φροντίδα.</p>
+    <img src="https://kidssavelives.gr/wp-content/uploads/2022/08/png_20220831_230743_0000.png" alt="Εικόνα με κιτ πρώτων βοηθειών">
+
+
+
+    <h3>Η μέθοδος ABC</h3>
+    <p>Η βασική προσέγγιση στις πρώτες βοήθειες είναι το ABC:</p>
+    <ul>
+        <li><strong>A – Airway (Αεραγωγός):</strong> Βεβαιωθείτε ότι ο αεραγωγός είναι ανοιχτός.</li>
+        <li><strong>B – Breathing (Αναπνοή):</strong> Ελέγξτε αν το άτομο αναπνέει.</li>
+        <li><strong>C – Circulation (Κυκλοφορία):</strong> Βεβαιωθείτε ότι η καρδιά χτυπά και το αίμα κυκλοφορεί.</li>
+    </ul>
+    <img src="https://www.bramptonfirstaidcpr.com/wp-content/uploads/2019/12/CAB-CPR.jpg" alt="Γράφημα ABC">
+
+    <h3>Βίντεο: Εισαγωγή στις Πρώτες Βοήθειες</h3>
+    <a href="https://www.youtube.com/watch?v=SL6kVwAUGP0">ΕΙΣΑΓΩΓΗ</a>
+
+</section>
+
+<hr>
+
+<!-- Σελίδα 2: ΚΑΡΠΑ -->
+<section id="page2">
+    <h2>Καρδιοαναπνευστική Αναζωογόνηση (ΚΑΡΠΑ)</h2>
+    <h3>Τι είναι η Καρδιοαναπνευστική Αναζωογόνηση;</h3>
+    <p>Η καρδιοαναπνευστική αναζωογόνηση (ΚΑΡΠΑ) είναι μια επείγουσα διαδικασία που εφαρμόζεται για να επαναφέρει την καρδιά και την αναπνοή ενός ατόμου που έχει σταματήσει να αναπνέει ή έχει υποστεί ανακοπή καρδιάς.</p>
+    <img src="https://slideplayer.gr/slide/1927500/7/images/5/%CE%A0%CF%81%CE%BF%CF%83%CE%AD%CE%B3%CE%B3%CE%B9%CF%83%CE%B5+%CE%BC%CE%B5+%CE%B1%CF%83%CF%86%CE%AC%CE%BB%CE%B5%CE%B9%CE%B1+2+%CE%B5%CE%BC%CF%86%CF%85%CF%83%CE%AE%CF%83%CE%B5%CE%B9%CF%82+%CE%B4%CE%B9%CE%AC%CF%83%CF%89%CF%83%CE%B7%CF%82+/+30+%CE%B8%CF%89%CF%81%CE%B1%CE%BA%CE%B9%CE%BA%CE%AD%CF%82+%CF%83%CF%85%CE%BC%CF%80%CE%B9%CE%AD%CF%83%CE%B5%CE%B9%CF%82.jpg" alt="Εικόνα εκτέλεσης ΚΑΡΠΑ">
+
+    <h3>Βήματα ΚΑΡΠΑ</h3>
+    <ul>
+        <li>1. Ελέγξτε αν το άτομο αναπνέει.</li>
+        <li>2. Κάντε συμπιέσεις στο στήθος.</li>
+        <li>3. Κάντε αναπνοές διάσωσης αν είναι απαραίτητο.</li>
+    </ul>
+
+    <h3>Βίντεο: Πώς να εκτελέσετε ΚΑΡΠΑ</h3>
+    <a href="https://www.youtube.com/watch?v=6swgIfU1q04">ΚΑΡΠΑ</a>
+</section>
+
+<hr>
+
+<!-- Σελίδα 3: Τραυματισμοί -->
+<section id="page3">
+    <h2>Αντιμετώπιση Τραυμάτων και Κακώσεων</h2>
+    <h3>Αιμορραγία</h3>
+    <p>Η αιμορραγία είναι η απώλεια αίματος από τα αγγεία. Στην περίπτωση σοβαρής αιμορραγίας, είναι απαραίτητο να σταματήσει άμεσα.</p>
+    <ul>
+        <li>Πιέστε την πληγή με έναν καθαρό επίδεσμο ή πανί.</li>
+        <li>Εάν η αιμορραγία συνεχίζεται, προσπαθήστε να υψώσετε το τραυματισμένο άκρο.</li>
+    </ul>
+    <img src="https://cdn11.bigcommerce.com/s-whipaa/product_images/uploaded_images/image1.jpg" alt="Εικόνα αιμορραγίας και πρώτων βοηθειών">
+
+    <h3>Εξαρθρώσεις και Κατάγματα</h3>
+    <p>Για την αντιμετώπιση εξαρθρώσεων ή καταγμάτων, είναι σημαντικό να ακινητοποιήσετε το τραυματισμένο μέλος πριν μεταφέρετε το άτομο σε ιατρική βοήθεια.</p>
+    <img src="https://slideplayer.gr/slide/16825422/97/images/11/%CE%9A%CE%91%CE%A4%CE%91%CE%93%CE%9C%CE%91%CE%A4%CE%91+%CE%8C%CF%84%CE%B1%CE%BD+%CE%BA%CE%AC%CF%80%CE%BF%CE%B9%CE%BF%CF%82+%CF%85%CF%80%CE%BF%CF%83%CF%84%CE%B5%CE%AF+%CE%BA%CE%AC%CE%BA%CF%89%CF%83%CE%B7+%CF%84%CE%BF%CF%85+%CE%BF%CF%83%CF%84%CE%BF%CF%8D%2C+%CE%B4%CE%B7%CE%BB%CE%B1%CE%B4%CE%AE+%CE%BA%CE%AC%CF%84%CE%B1%CE%B3%CE%BC%CE%B1+%CE%AE+%CE%B4%CE%B9%CE%AC%CF%83%CF%84%CF%81%CE%B5%CE%BC%CE%BC%CE%B1%2C+%CE%B5%CE%BA%CE%B4%CE%B7%CE%BB%CF%8E%CE%BD%CE%B5%CE%B9+%CE%BC%CE%AF%CE%B1..jpg" alt="Εικόνα καταγμάτων και εξαρθρώσεων">
+
+    <h3>Βίντεο: Αντιμετώπιση Τραυμάτων</h3>
+    <a href="https://www.youtube.com/watch?v=78SVRsARnw0">ΤΡΑΥΜΑΤΙΣΜΟΙ</a>
+</section>
+
+<hr>
+
+<!-- Σελίδα 4: Δηλητηριάσεις -->
+<section id="page4">
+    <h2>Αντιμετώπιση Δηλητηριάσεων</h2>
+    <h3>Δηλητηρίαση από Τρόφιμα</h3>
+    <p>Η δηλητηρίαση από τρόφιμα προκαλείται από την κατανάλωση τροφών που περιέχουν τοξίνες ή μικρόβια.</p>
+    <ul>
+        <li>Σιγουρευτείτε ότι το άτομο παραμένει ενυδατωμένο.</li>
+        <li>Καλείτε αμέσως το 166 ή 112 για βοήθεια.</li>
+    </ul>
+    <img src="https://fsns.com/wp-content/uploads/2023/01/shutterstock_2200217137-scaled-1.jpg" alt="Εικόνα δηλητηρίασης από τρόφιμα">
+
+    <h3>Δηλητηρίαση από Χημικές Ουσίες</h3>
+    <p>Αντιμετώπιση δηλητηριάσεων από χημικές ουσίες περιλαμβάνει την απομάκρυνση του ατόμου από την πηγή και τον καθαρισμό του δέρματος ή του στόματος αν έχει έρθει σε επαφή με το τοξικό υλικό.</p>
+    <img src="https://www.kythiraika.gr/wp-content/uploads/2017/11/Screenshot-2017-11-12-21.36.45.png" alt="Εικόνα δηλητηρίασης από χημικές ουσίες">
+
+    <h3>Βίντεο: Αντιμετώπιση Δηλητηριάσεων</h3>
+    <a href="https://www.youtube.com/watch?v=dUUwUkswxWE">ΔΗΛΗΤΗΡΙΑΣΕΙΣ</a>
+</section>
+
+<section class="closing">
+    <p>Η γνώση πρώτων βοηθειών είναι δύναμη. Ελπίζουμε αυτό το υλικό να σας ενίσχυσε ώστε να μπορείτε να δράσετε σωστά σε μία επείγουσα κατάσταση. Μείνετε ασφαλείς και ενημερωμένοι!</p>
+</section>
+
+<footer>
+    <p>Μάθημα Πρώτων Βοηθειών | MOOC 2025</p>
+</footer>
+
+<hr>
+
+<div class="quiz">
+    <h3>Quiz: Τι θυμάσαι;</h3>
+    <form id="quizForm">
+        <div>
+            <p>1. Τι σημαίνει το «A» στο ABC;</p>
+            <label><input type="radio" name="q1" value="a"> Action</label><br>
+            <label><input type="radio" name="q1" value="b"> Airway</label><br>
+            <label><input type="radio" name="q1" value="c"> Alert</label>
+        </div><br>
+
+        <div>
+            <p>2. Ποιο είναι το σωστό επείγον αριθμό στην Ελλάδα;</p>
+            <label><input type="radio" name="q2" value="a"> 999</label><br>
+            <label><input type="radio" name="q2" value="b"> 112</label><br>
+            <label><input type="radio" name="q2" value="c"> 911</label>
+        </div><br>
+
+        <div>
+            <p>3. Ποια είναι η πρώτη ενέργεια όταν δούμε ένα άτομο αναίσθητο;</p>
+            <label><input type="radio" name="q3" value="a"> Τον βάζουμε σε πλάγια θέση</label><br>
+            <label><input type="radio" name="q3" value="b"> Τον ραντίζουμε με νερό</label><br>
+            <label><input type="radio" name="q3" value="c"> Ελέγχουμε αν αναπνέει</label>
+        </div><br>
+
+        <div>
+            <p>4. Ποια είναι η σωστή σειρά του ABC;</p>
+            <label><input type="radio" name="q4" value="a"> Airway, Breathing, Circulation</label><br>
+            <label><input type="radio" name="q4" value="b"> Alert, Blood, CPR</label><br>
+            <label><input type="radio" name="q4" value="c"> Action, Break, Call</label>
+        </div><br>
+
+        <div>
+            <p>5. Πότε σταματάμε τις θωρακικές συμπιέσεις;</p>
+            <label><input type="radio" name="q5" value="a"> Όταν κουραστούμε</label><br>
+            <label><input type="radio" name="q5" value="b"> Όταν έρθει βοήθεια ή το άτομο ανανήψει</label><br>
+            <label><input type="radio" name="q5" value="c"> Όταν περάσουν 5 λεπτά</label>
+        </div><br>
+
+        <button type="button" onclick="submitQuiz()">Υποβολή</button>
+    </form>
+    <p id="quizResult" style="font-weight: bold; margin-top: 15px;"></p>
+</div>
+<script>
+function submitQuiz() {
+    const answers = {
+        q1: "b",
+        q2: "b",
+        q3: "c",
+        q4: "a",
+        q5: "b"
+    };
+
+    let score = 0;
+    for (let q in answers) {
+        const selected = document.querySelector(`input[name="${q}"]:checked`);
+        if (selected && selected.value === answers[q]) {
+            score++;
+        }
+    }
+
+    const result = document.getElementById("quizResult");
+    result.textContent = `Σκορ: ${score}/5 ${score === 5 ? "🎉 Μπράβο!" : ""}`;
+}
+</script>
+
+
+<section id="contact">
+    <h2>Επικοινωνία</h2>
+    <p>Έχεις απορίες ή θέλεις να μας στείλεις σχόλια; Συμπλήρωσε τη φόρμα παρακάτω:</p>
+    <form id="contactForm">
+        <label for="name">Όνομα:</label><br>
+        <input type="text" id="name" name="name" required style="width:100%; padding:8px;"><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required style="width:100%; padding:8px;"><br><br>
+
+        <label for="message">Μήνυμα:</label><br>
+        <textarea id="message" name="message" rows="5" required style="width:100%; padding:8px;"></textarea><br><br>
+
+        <button type="submit">Αποστολή</button>
+        <p id="contactStatus" style="margin-top:10px; font-weight:bold;"></p>
+    </form>
+</section>
+
+<script>
+    const form = document.getElementById('contactForm');
+    form.addEventListener('submit', function(e) {
+        e.preventDefault();
+        document.getElementById('contactStatus').textContent = "✅ Το μήνυμά σου καταχωρήθηκε (χωρίς αποστολή server).";
+        form.reset();
+    });
+</script>
+    </main>
+</div>
+
+<script>
+function searchContent() {
+    const input = document.getElementById("searchInput").value.toLowerCase();
+    const sections = document.querySelectorAll("section");
+    let found = false;
+
+    sections.forEach(section => {
+        const text = section.innerText.toLowerCase();
+        if (text.includes(input)) {
+            section.scrollIntoView({ behavior: 'smooth' });
+            section.style.backgroundColor = "#ffffcc";
+            setTimeout(() => {
+                section.style.backgroundColor = "white";
+            }, 2000);
+            found = true;
+        }
+    });
+
+    document.getElementById("searchResult").textContent = found
+        ? "Το κείμενο βρέθηκε!"
+        : "Δεν βρέθηκε τίποτα.";
+}
+</script>
+
+</body>
+</html>
